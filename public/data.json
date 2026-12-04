@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-03",
-  "fin": "2027-04-03",
-  "genere": "2026-12-03T04:46",
+  "debut": "2026-12-04",
+  "fin": "2027-04-04",
+  "genere": "2026-12-04T05:49",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 331
+    "nb": 379
    },
    {
     "nom": "Playtomic",
@@ -28,111 +28,6 @@
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-03",
-   "fin": "2026-12-03",
-   "heure": "13:00",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P 100 flash 13h - 17h du Bois d'Ars",
-   "club": "TENNIS & PADEL CLUB DU BOIS D'ARS",
-   "ville": "Limonest",
-   "distance_km": 10.6,
-   "prix": "20 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/271498"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-03",
-   "fin": "2026-12-03",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 Hommes 2B Sports",
-   "club": "2B SPORTS",
-   "ville": "VILLEURBANNE",
-   "distance_km": 5.4,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/297123"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-03",
-   "fin": "2026-12-03",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100",
-   "club": "PADEL SHOT LYON",
-   "ville": "CRAPONNE",
-   "distance_km": 7.1,
-   "prix": "0 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/270852"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-03",
-   "fin": "2026-12-03",
-   "heure": "",
-   "niveaux": [
-    "P250"
-   ],
-   "libelle": "ALL IN P250",
-   "club": "ALL IN PADEL 69",
-   "ville": "DECINES CHARPIEU",
-   "distance_km": 11.2,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/270368"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-03",
-   "fin": "2026-12-03",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 H SOIREE",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/268166"
-    }
-   ]
-  },
   {
    "debut": "2026-12-04",
    "fin": "2026-12-04",
@@ -3599,6 +3494,27 @@
    ]
   },
   {
+   "debut": "2027-01-16",
+   "fin": "2027-01-16",
+   "heure": "",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "P250 HOMMES APRES MIDI",
+   "club": "MAISON PADEL",
+   "ville": "ST JEAN DE BOURNAY",
+   "distance_km": 36.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/340013"
+    }
+   ]
+  },
+  {
    "debut": "2027-01-17",
    "fin": "2027-01-17",
    "heure": "",
@@ -4083,12 +3999,12 @@
   },
   {
    "debut": "2027-01-22",
-   "fin": "2027-01-22",
+   "fin": "2027-01-24",
    "heure": "",
    "niveaux": [
-    "P25"
+    "P1000"
    ],
-   "libelle": "P25 Soirée",
+   "libelle": "P1000 MESSIEURS",
    "club": "OLYMPIA SPORTS",
    "ville": "PONT EVEQUE",
    "distance_km": 26.7,
@@ -4098,7 +4014,7 @@
    "sources": [
     {
      "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/324898"
+     "lien": "https://tenup.fft.fr/tournoi/263826"
     }
    ]
   },
@@ -4141,27 +4057,6 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/271714"
-    }
-   ]
-  },
-  {
-   "debut": "2027-01-23",
-   "fin": "2027-01-23",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 JOURNEE",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/337823"
     }
    ]
   },
@@ -4754,6 +4649,27 @@
    ]
   },
   {
+   "debut": "2027-02-05",
+   "fin": "2027-02-05",
+   "heure": "12:00",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "TC TREVOUX - P50 H - 05/02 - 12h-16h30",
+   "club": "TREVOUX (TENNIS CLUB DE)",
+   "ville": "TREVOUX",
+   "distance_km": 21.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336341"
+    }
+   ]
+  },
+  {
    "debut": "2027-02-06",
    "fin": "2027-02-06",
    "heure": "",
@@ -4771,6 +4687,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/269564"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-06",
+   "fin": "2027-02-06",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P 25 HOMMES",
+   "club": "SAINT MAURICE (TENNIS)",
+   "ville": "ST MAURICE DE BEYNOST",
+   "distance_km": 13.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/339062"
     }
    ]
   },
@@ -4966,6 +4903,27 @@
   {
    "debut": "2027-02-09",
    "fin": "2027-02-09",
+   "heure": "13:30",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "TC TREVOUX - P100 H - 09/02 - 13h30-18h",
+   "club": "TREVOUX (TENNIS CLUB DE)",
+   "ville": "TREVOUX",
+   "distance_km": 21.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336317"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-09",
+   "fin": "2027-02-09",
    "heure": "",
    "niveaux": [
     "P25"
@@ -5128,6 +5086,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/324927"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-14",
+   "fin": "2027-02-14",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 HOMMES JOURNEE",
+   "club": "MAISON PADEL",
+   "ville": "ST JEAN DE BOURNAY",
+   "distance_km": 36.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/271178"
     }
    ]
   },
@@ -5300,6 +5279,48 @@
    ]
   },
   {
+   "debut": "2027-02-18",
+   "fin": "2027-02-18",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 H SOIREE",
+   "club": "OLYMPIA SPORTS",
+   "ville": "PONT EVEQUE",
+   "distance_km": 26.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/268564"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-19",
+   "fin": "2027-02-19",
+   "heure": "",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "P250 JOURNEE",
+   "club": "OLYMPIA SPORTS",
+   "ville": "PONT EVEQUE",
+   "distance_km": 26.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/324935"
+    }
+   ]
+  },
+  {
    "debut": "2027-02-19",
    "fin": "2027-02-19",
    "heure": "",
@@ -5317,6 +5338,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/270048"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-20",
+   "fin": "2027-02-20",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 DAMES / P100 MESSIEURS",
+   "club": "OLYMPIA SPORTS",
+   "ville": "PONT EVEQUE",
+   "distance_km": 26.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/324936"
     }
    ]
   },
@@ -5363,6 +5405,27 @@
    ]
   },
   {
+   "debut": "2027-02-23",
+   "fin": "2027-02-23",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 H SOIREE",
+   "club": "OLYMPIA SPORTS",
+   "ville": "PONT EVEQUE",
+   "distance_km": 26.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/268565"
+    }
+   ]
+  },
+  {
    "debut": "2027-02-24",
    "fin": "2027-02-24",
    "heure": "09:00",
@@ -5380,6 +5443,111 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/268880"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-25",
+   "fin": "2027-02-25",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 H SOIREE",
+   "club": "OLYMPIA SPORTS",
+   "ville": "PONT EVEQUE",
+   "distance_km": 26.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/268566"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-26",
+   "fin": "2027-02-26",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 HOMMES SOIREE",
+   "club": "MAISON PADEL",
+   "ville": "ST JEAN DE BOURNAY",
+   "distance_km": 36.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/271216"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-27",
+   "fin": "2027-02-27",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P 50 Hommes",
+   "club": "SAINT MAURICE (TENNIS)",
+   "ville": "ST MAURICE DE BEYNOST",
+   "distance_km": 13.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/339081"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-27",
+   "fin": "2027-02-27",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 Hommes Apres Midi",
+   "club": "VIENNE TC",
+   "ville": "VIENNE",
+   "distance_km": 28.8,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/269743"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-27",
+   "fin": "2027-02-27",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 HOMMES APRES MIDI",
+   "club": "MAISON PADEL",
+   "ville": "ST JEAN DE BOURNAY",
+   "distance_km": 36.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/271218"
     }
    ]
   },
@@ -5405,6 +5573,405 @@
    ]
   },
   {
+   "debut": "2027-02-28",
+   "fin": "2027-02-28",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100",
+   "club": "PONT EVEQUE TC",
+   "ville": "PONT EVEQUE",
+   "distance_km": 26.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/343502"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-01",
+   "fin": "2027-03-01",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 HOMMES JOURNEE",
+   "club": "MAISON PADEL",
+   "ville": "ST JEAN DE BOURNAY",
+   "distance_km": 36.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/322536"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-04",
+   "fin": "2027-03-04",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "EP LA BOISSE - P100 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336540"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-05",
+   "fin": "2027-03-05",
+   "heure": "12:00",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "TC TREVOUX - P50 H - 05/03 - 12h-16h30",
+   "club": "TREVOUX (TENNIS CLUB DE)",
+   "ville": "TREVOUX",
+   "distance_km": 21.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336345"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-06",
+   "fin": "2027-03-06",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 MESSIEUR ST MAURICE DE BEYNOST TENNIS & PADEL",
+   "club": "SAINT MAURICE (TENNIS)",
+   "ville": "ST MAURICE DE BEYNOST",
+   "distance_km": 13.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/332367"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-06",
+   "fin": "2027-03-07",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "EP LA BOISSE - P50H samedi + P250 mixte dimanche",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336584"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-08",
+   "fin": "2027-03-08",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 HOMMES SAINT-MAURICE DE BEYNOST TENNIS & PADEL",
+   "club": "SAINT MAURICE (TENNIS)",
+   "ville": "ST MAURICE DE BEYNOST",
+   "distance_km": 13.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/332389"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-08",
+   "fin": "2027-03-08",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "EP LA BOISSE - P50 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336613"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-09",
+   "fin": "2027-03-09",
+   "heure": "13:30",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "TC TREVOUX - P25 H - 09/03 - 13h30-18h",
+   "club": "TREVOUX (TENNIS CLUB DE)",
+   "ville": "TREVOUX",
+   "distance_km": 21.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336383"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-12",
+   "fin": "2027-03-12",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "EP LA BOISSE - P50 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336618"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-12",
+   "fin": "2027-03-12",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "EP LA BOISSE - P25 messieurs soirée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336622"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-16",
+   "fin": "2027-03-16",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 Padel Côtière",
+   "club": "PADEL COTIERE",
+   "ville": "Neyron",
+   "distance_km": 9.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/328342"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-18",
+   "fin": "2027-03-18",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "EP LA BOISSE - P25 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336653"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-20",
+   "fin": "2027-03-20",
+   "heure": "09:00",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "TC TREVOUX - P50 H - 20/03 - 9h-13h30",
+   "club": "TREVOUX (TENNIS CLUB DE)",
+   "ville": "TREVOUX",
+   "distance_km": 21.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336349"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-21",
+   "fin": "2027-03-21",
+   "heure": "",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "P250 HOMMES SAINT-MAURICE DE BEYNOST TENNIS&PADEL",
+   "club": "SAINT MAURICE (TENNIS)",
+   "ville": "ST MAURICE DE BEYNOST",
+   "distance_km": 13.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/332440"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-21",
+   "fin": "2027-03-21",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "EP LA BOISSE - P100 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336659"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-22",
+   "fin": "2027-03-22",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 HOMMES ST MAURICE DE BEYNOST",
+   "club": "SAINT MAURICE (TENNIS)",
+   "ville": "ST MAURICE DE BEYNOST",
+   "distance_km": 13.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/330646"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-22",
+   "fin": "2027-03-22",
+   "heure": "",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "EP LA BOISSE - P250 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336664"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-26",
+   "fin": "2027-03-26",
+   "heure": "09:00",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "TC TREVOUX - P100 H - 26/03 - 9h-13h30",
+   "club": "TREVOUX (TENNIS CLUB DE)",
+   "ville": "TREVOUX",
+   "distance_km": 21.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336319"
+    }
+   ]
+  },
+  {
    "debut": "2027-03-26",
    "fin": "2027-03-28",
    "heure": "",
@@ -5422,6 +5989,132 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/282509"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-26",
+   "fin": "2027-03-26",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "EP LA BOISSE - P100 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336667"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-26",
+   "fin": "2027-03-26",
+   "heure": "",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "EP LA BOISSE - P250 messieurs soirée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336670"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-27",
+   "fin": "2027-03-27",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 Padel Côtière",
+   "club": "PADEL COTIERE",
+   "ville": "Neyron",
+   "distance_km": 9.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/328349"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-27",
+   "fin": "2027-03-27",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "EP LA BOISSE - P25 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336678"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-01",
+   "fin": "2027-04-01",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "EP LA BOISSE - P25 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336686"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-03",
+   "fin": "2027-04-03",
+   "heure": "09:00",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "TC TREVOUX - P25 H - 03/04 - 9h-13h30",
+   "club": "TREVOUX (TENNIS CLUB DE)",
+   "ville": "TREVOUX",
+   "distance_km": 21.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336387"
     }
    ]
   }
