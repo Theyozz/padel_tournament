@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-05",
-  "fin": "2027-04-05",
-  "genere": "2026-12-05T14:08",
+  "debut": "2026-12-06",
+  "fin": "2027-04-06",
+  "genere": "2026-12-06T14:16",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 371
+    "nb": 361
    },
    {
     "nom": "Playtomic",
@@ -28,195 +28,6 @@
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-05",
-   "fin": "2026-12-05",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 - Lyon V&V Padel",
-   "club": "LYON PADEL",
-   "ville": "VAULX EN VELIN",
-   "distance_km": 5.9,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/300402"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-05",
-   "fin": "2026-12-05",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "ALL IN COUNTRY CLUB P50H TELETHON",
-   "club": "ALL IN COUNTRY CLUB DECINES",
-   "ville": "DECINES CHARPIEU",
-   "distance_km": 11.0,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/331959"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-05",
-   "fin": "2026-12-05",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 Messieurs + P50 Dames",
-   "club": "ESPRIT PADEL CLUB",
-   "ville": "ST PRIEST",
-   "distance_km": 12.3,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/271640"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-05",
-   "fin": "2026-12-05",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 Nocturne pour le Téléthon",
-   "club": "ESPRIT PADEL CLUB",
-   "ville": "ST PRIEST",
-   "distance_km": 12.3,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/324787"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-05",
-   "fin": "2026-12-05",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "TC TREVOUX P100 H 05/12",
-   "club": "TREVOUX (TENNIS CLUB DE)",
-   "ville": "TREVOUX",
-   "distance_km": 21.2,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/320167"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-05",
-   "fin": "2026-12-06",
-   "heure": "",
-   "niveaux": [
-    "P250"
-   ],
-   "libelle": "P250 DAMES / P250 MESSIEURS",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/263819"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-05",
-   "fin": "2026-12-05",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 homme Vienne",
-   "club": "VIENNE TC",
-   "ville": "VIENNE",
-   "distance_km": 28.8,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/269222"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-05",
-   "fin": "2026-12-05",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 HOMMES SOIREE",
-   "club": "MAISON PADEL",
-   "ville": "ST JEAN DE BOURNAY",
-   "distance_km": 36.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/271031"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-05",
-   "fin": "2026-12-05",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 du Samedi après-midi - POLE PADEL BELLEVILLE",
-   "club": "POLE PADEL",
-   "ville": "BELLEVILLE",
-   "distance_km": 38.4,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/328876"
-    }
-   ]
-  },
   {
    "debut": "2026-12-06",
    "fin": "2026-12-06",
@@ -4229,6 +4040,27 @@
    ]
   },
   {
+   "debut": "2027-01-29",
+   "fin": "2027-01-29",
+   "heure": "",
+   "niveaux": [
+    "P500"
+   ],
+   "libelle": "P500H JOURNEE",
+   "club": "MAISON PADEL",
+   "ville": "ST JEAN DE BOURNAY",
+   "distance_km": 36.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/341909"
+    }
+   ]
+  },
+  {
    "debut": "2027-01-30",
    "fin": "2027-01-30",
    "heure": "09:00",
@@ -5968,6 +5800,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336387"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-05",
+   "fin": "2027-04-05",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "EP LA BOISSE - P25 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336703"
     }
    ]
   }
