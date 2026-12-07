@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-06",
-  "fin": "2027-04-06",
-  "genere": "2026-12-06T14:16",
+  "debut": "2026-12-07",
+  "fin": "2027-04-07",
+  "genere": "2026-12-07T16:47",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 361
+    "nb": 362
    },
    {
     "nom": "Playtomic",
@@ -28,69 +28,6 @@
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-06",
-   "fin": "2026-12-06",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 TC LA PAPE",
-   "club": "PAPE (TENNIS CLUB DE LA)",
-   "ville": "RILLIEUX LA PAPE",
-   "distance_km": 6.8,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/305128"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-06",
-   "fin": "2026-12-06",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 HOMMES SAINT-MAURICE DE BEYNOST",
-   "club": "SAINT MAURICE (TENNIS)",
-   "ville": "ST MAURICE DE BEYNOST",
-   "distance_km": 13.6,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/305889"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-06",
-   "fin": "2026-12-06",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 Hommes et Dames",
-   "club": "EDEN PADEL La Grand-Croix",
-   "ville": "LA GRAND CROIX",
-   "distance_km": 35.5,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/322175"
-    }
-   ]
-  },
   {
    "debut": "2026-12-07",
    "fin": "2026-12-07",
@@ -266,27 +203,6 @@
    "niveaux": [
     "P100"
    ],
-   "libelle": "P100 MESSIEURS AS CALUIRE mardi 08/12 (matin)",
-   "club": "CALUIRE (TENNIS CLUB AS)",
-   "ville": "CALUIRE ET CUIRE",
-   "distance_km": 4.9,
-   "prix": "20 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/270643"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-08",
-   "fin": "2026-12-08",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
    "libelle": "P100 Padel Cotière",
    "club": "NEYRON (TENNIS CLUB DE)",
    "ville": "NEYRON",
@@ -382,6 +298,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/268864"
+    }
+   ]
+  },
+  {
+   "debut": "2026-12-09",
+   "fin": "2026-12-09",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 FLASH",
+   "club": "STELLA PADEL SOCIETY",
+   "ville": "Dardilly",
+   "distance_km": 8.1,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/337634"
     }
    ]
   },
@@ -5804,6 +5741,48 @@
    ]
   },
   {
+   "debut": "2027-04-04",
+   "fin": "2027-04-04",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "EP LA BOISSE - P50 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336696"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-05",
+   "fin": "2027-04-05",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 HOMMES ST MAURICE DE BEYNOST TENNIS & PADEL",
+   "club": "SAINT MAURICE (TENNIS)",
+   "ville": "ST MAURICE DE BEYNOST",
+   "distance_km": 13.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/332312"
+    }
+   ]
+  },
+  {
    "debut": "2027-04-05",
    "fin": "2027-04-05",
    "heure": "",
@@ -5821,6 +5800,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336703"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-06",
+   "fin": "2027-04-06",
+   "heure": "13:30",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "TC TREVOUX - P50 H - 06/04 - 13h30-18h",
+   "club": "TREVOUX (TENNIS CLUB DE)",
+   "ville": "TREVOUX",
+   "distance_km": 21.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336353"
     }
    ]
   }
