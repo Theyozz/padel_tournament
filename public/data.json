@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-08",
-  "fin": "2027-04-08",
-  "genere": "2026-12-08T16:27",
+  "debut": "2026-12-09",
+  "fin": "2027-04-09",
+  "genere": "2026-12-09T18:46",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 355
+    "nb": 356
    },
    {
     "nom": "Playtomic",
@@ -28,90 +28,6 @@
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-08",
-   "fin": "2026-12-08",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 Padel Cotière",
-   "club": "NEYRON (TENNIS CLUB DE)",
-   "ville": "NEYRON",
-   "distance_km": 9.5,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/271898"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-08",
-   "fin": "2026-12-08",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "ALL IN COUNTRY CLUB P25H",
-   "club": "ALL IN COUNTRY CLUB DECINES",
-   "ville": "DECINES CHARPIEU",
-   "distance_km": 11.0,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/267710"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-08",
-   "fin": "2026-12-08",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 H SOIREE",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/268170"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-08",
-   "fin": "2026-12-08",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 Hommes matinal",
-   "club": "EDEN PADEL La Grand-Croix",
-   "ville": "LA GRAND CROIX",
-   "distance_km": 35.5,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/322177"
-    }
-   ]
-  },
   {
    "debut": "2026-12-09",
    "fin": "2026-12-09",
@@ -2868,6 +2784,27 @@
    "fin": "2027-01-16",
    "heure": "",
    "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 lyon padel vv",
+   "club": "LYON PADEL",
+   "ville": "VAULX EN VELIN",
+   "distance_km": 5.9,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/344004"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-16",
+   "fin": "2027-01-16",
+   "heure": "",
+   "niveaux": [
     "P250"
    ],
    "libelle": "P500D/P250H Du Samedi CRAPONNE",
@@ -3792,6 +3729,27 @@
    "fin": "2027-01-29",
    "heure": "",
    "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 PS ST Genis Laval",
+   "club": "PADEL SHOT LYON",
+   "ville": "SAINT GENIS LAVAL",
+   "distance_km": 8.3,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/269530"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-29",
+   "fin": "2027-01-29",
+   "heure": "",
+   "niveaux": [
     "P250"
    ],
    "libelle": "P250 Hommes soirée",
@@ -3868,6 +3826,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336379"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-30",
+   "fin": "2027-01-30",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 lyon padel vv",
+   "club": "LYON PADEL",
+   "ville": "VAULX EN VELIN",
+   "distance_km": 5.9,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/344018"
     }
    ]
   },
@@ -4141,6 +4120,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336341"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-05",
+   "fin": "2027-02-05",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 HOMMES SOIRÉE TCDC",
+   "club": "DARDILLY CHAMPAGNE (TENNIS CLUB)",
+   "ville": "CHAMPAGNE AU MONT D OR",
+   "distance_km": 6.5,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/337773"
     }
    ]
   },
