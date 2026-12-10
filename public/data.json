@@ -4,20 +4,19 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-09",
-  "fin": "2027-04-09",
-  "genere": "2026-12-09T18:46",
+  "debut": "2026-12-10",
+  "fin": "2027-04-10",
+  "genere": "2026-12-10T20:43",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 356
+    "nb": 358
    },
    {
     "nom": "Playtomic",
-    "ok": false,
-    "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://playtomic.com/search?q=Lyon"
+    "ok": true,
+    "nb": 0
    },
    {
     "nom": "4PADEL",
@@ -28,48 +27,6 @@
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-09",
-   "fin": "2026-12-09",
-   "heure": "09:00",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 Hommes Flash (9h-13h)",
-   "club": "GONES PADEL",
-   "ville": "Irigny",
-   "distance_km": 8.0,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/268864"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-09",
-   "fin": "2026-12-09",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 FLASH",
-   "club": "STELLA PADEL SOCIETY",
-   "ville": "Dardilly",
-   "distance_km": 8.1,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/337634"
-    }
-   ]
-  },
   {
    "debut": "2026-12-10",
    "fin": "2026-12-10",
@@ -4317,6 +4274,27 @@
    "fin": "2027-02-08",
    "heure": "",
    "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 FLASH",
+   "club": "STELLA PADEL SOCIETY",
+   "ville": "Dardilly",
+   "distance_km": 8.1,
+   "prix": "",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/326823"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-08",
+   "fin": "2027-02-08",
+   "heure": "",
+   "niveaux": [
     "P100"
    ],
    "libelle": "P100H - Esprit Padel La Boisse",
@@ -4435,6 +4413,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/270391"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-12",
+   "fin": "2027-02-12",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 PS ST Genis Laval",
+   "club": "PADEL SHOT LYON",
+   "ville": "SAINT GENIS LAVAL",
+   "distance_km": 8.3,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/269536"
     }
    ]
   },
@@ -5674,6 +5673,48 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336353"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-09",
+   "fin": "2027-04-11",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "tournoi interne",
+   "club": "MEYZIEU TENNIS",
+   "ville": "MEYZIEU",
+   "distance_km": 14.0,
+   "prix": "10 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/334818"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-09",
+   "fin": "2027-04-09",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "EP LA BOISSE - P100 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336706"
     }
    ]
   }
