@@ -4,50 +4,31 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-10",
-  "fin": "2027-04-10",
-  "genere": "2026-12-10T20:43",
+  "debut": "2026-12-11",
+  "fin": "2027-04-11",
+  "genere": "2026-12-11T21:50",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 358
+    "nb": 384
    },
    {
     "nom": "Playtomic",
-    "ok": true,
-    "nb": 0
+    "ok": false,
+    "nb": 0,
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://playtomic.com/search?q=Lyon"
    },
    {
     "nom": "4PADEL",
-    "ok": true,
-    "nb": 0
+    "ok": false,
+    "nb": 0,
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-11T00%3A00%3A00.000Z&startingDateTo=2027-04-11T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
    }
   ],
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-10",
-   "fin": "2026-12-10",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "ALL IN P100",
-   "club": "ALL IN PADEL 69",
-   "ville": "DECINES CHARPIEU",
-   "distance_km": 11.2,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/270370"
-    }
-   ]
-  },
   {
    "debut": "2026-12-11",
    "fin": "2026-12-11",
@@ -1452,6 +1433,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/318624"
+    }
+   ]
+  },
+  {
+   "debut": "2026-12-31",
+   "fin": "2026-12-31",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "ALL IN P25H Villefranche",
+   "club": "ALL IN PADEL 69",
+   "ville": "VILLEFRANCHE SUR SAONE",
+   "distance_km": 27.3,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/334551"
     }
    ]
   },
@@ -3684,6 +3686,27 @@
   {
    "debut": "2027-01-29",
    "fin": "2027-01-29",
+   "heure": "17:00",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 Hommes (17h-23h)",
+   "club": "GONES PADEL",
+   "ville": "Irigny",
+   "distance_km": 8.0,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/345199"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-29",
+   "fin": "2027-01-29",
    "heure": "",
    "niveaux": [
     "P25"
@@ -4098,6 +4121,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/337773"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-05",
+   "fin": "2027-02-05",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "ALL IN P25 Villefranche",
+   "club": "ALL IN PADEL 69",
+   "ville": "VILLEFRANCHE SUR SAONE",
+   "distance_km": 27.3,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/270040"
     }
    ]
   },
@@ -4692,6 +4736,27 @@
   {
    "debut": "2027-02-17",
    "fin": "2027-02-17",
+   "heure": "09:00",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 Hommes Flash (9h-13h)",
+   "club": "GONES PADEL",
+   "ville": "Irigny",
+   "distance_km": 8.0,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/268877"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-17",
+   "fin": "2027-02-17",
    "heure": "",
    "niveaux": [
     "P250"
@@ -4946,6 +5011,27 @@
    "fin": "2027-02-26",
    "heure": "",
    "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 PS ST Genis Laval",
+   "club": "PADEL SHOT LYON",
+   "ville": "SAINT GENIS LAVAL",
+   "distance_km": 8.3,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/269538"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-26",
+   "fin": "2027-02-26",
+   "heure": "",
+   "niveaux": [
     "P100"
    ],
    "libelle": "P100 HOMMES SOIREE",
@@ -5110,6 +5196,48 @@
    ]
   },
   {
+   "debut": "2027-03-04",
+   "fin": "2027-03-04",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 Hommes Soirée",
+   "club": "VIENNE TC",
+   "ville": "VIENNE",
+   "distance_km": 28.8,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/334975"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-04",
+   "fin": "2027-03-04",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 Hommes journée",
+   "club": "EDEN PADEL La Grand-Croix",
+   "ville": "LA GRAND CROIX",
+   "distance_km": 35.5,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/330954"
+    }
+   ]
+  },
+  {
    "debut": "2027-03-05",
    "fin": "2027-03-05",
    "heure": "12:00",
@@ -5127,6 +5255,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336345"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-05",
+   "fin": "2027-03-05",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "ALL IN P25H Villefranche",
+   "club": "ALL IN PADEL 69",
+   "ville": "VILLEFRANCHE SUR SAONE",
+   "distance_km": 27.3,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/334459"
     }
    ]
   },
@@ -5169,6 +5318,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336584"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-06",
+   "fin": "2027-03-06",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 Saint Chamond",
+   "club": "SAINT CHAMOND (TEN SQUASH CLUB)",
+   "ville": "ST CHAMOND",
+   "distance_km": 39.6,
+   "prix": "20 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/331318"
     }
    ]
   },
@@ -5236,6 +5406,27 @@
    ]
   },
   {
+   "debut": "2027-03-10",
+   "fin": "2027-03-10",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 Matin Hommes",
+   "club": "EDEN PADEL La Grand-Croix",
+   "ville": "LA GRAND CROIX",
+   "distance_km": 35.5,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/330974"
+    }
+   ]
+  },
+  {
    "debut": "2027-03-12",
    "fin": "2027-03-12",
    "heure": "",
@@ -5274,6 +5465,48 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336622"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-12",
+   "fin": "2027-03-12",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 Hommes Après midi",
+   "club": "EDEN PADEL La Grand-Croix",
+   "ville": "LA GRAND CROIX",
+   "distance_km": 35.5,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/330979"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-15",
+   "fin": "2027-03-15",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 Hommes journée",
+   "club": "EDEN PADEL La Grand-Croix",
+   "ville": "LA GRAND CROIX",
+   "distance_km": 35.5,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/330987"
     }
    ]
   },
@@ -5337,6 +5570,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336349"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-20",
+   "fin": "2027-03-20",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 MESSIEURS SAINT CHAMOND",
+   "club": "SAINT CHAMOND (TEN SQUASH CLUB)",
+   "ville": "ST CHAMOND",
+   "distance_km": 39.6,
+   "prix": "20 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/331307"
     }
    ]
   },
@@ -5421,6 +5675,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336664"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-22",
+   "fin": "2027-03-22",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 Hommes",
+   "club": "EDEN PADEL La Grand-Croix",
+   "ville": "LA GRAND CROIX",
+   "distance_km": 35.5,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/330995"
     }
    ]
   },
@@ -5551,6 +5826,27 @@
    ]
   },
   {
+   "debut": "2027-03-30",
+   "fin": "2027-03-30",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 Hommes matinal",
+   "club": "EDEN PADEL La Grand-Croix",
+   "ville": "LA GRAND CROIX",
+   "distance_km": 35.5,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/331004"
+    }
+   ]
+  },
+  {
    "debut": "2027-04-01",
    "fin": "2027-04-01",
    "heure": "",
@@ -5568,6 +5864,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336686"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-02",
+   "fin": "2027-04-02",
+   "heure": "",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "P250 Hommes soir",
+   "club": "EDEN PADEL La Grand-Croix",
+   "ville": "LA GRAND CROIX",
+   "distance_km": 35.5,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/330961"
     }
    ]
   },
@@ -5677,6 +5994,27 @@
    ]
   },
   {
+   "debut": "2027-04-08",
+   "fin": "2027-04-08",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 Hommes journée",
+   "club": "EDEN PADEL La Grand-Croix",
+   "ville": "LA GRAND CROIX",
+   "distance_km": 35.5,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/330975"
+    }
+   ]
+  },
+  {
    "debut": "2027-04-09",
    "fin": "2027-04-11",
    "heure": "",
@@ -5715,6 +6053,69 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336706"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-10",
+   "fin": "2027-04-10",
+   "heure": "",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "EP LA BOISSE - P250 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336711"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-10",
+   "fin": "2027-04-10",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 Avril Saint André de Corcy",
+   "club": "SAINT ANDRE DE CORCY (TCM)",
+   "ville": "ST ANDRE DE CORCY",
+   "distance_km": 20.5,
+   "prix": "20 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/334128"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-10",
+   "fin": "2027-04-10",
+   "heure": "",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "P250 SAINT-CHAMOND",
+   "club": "SAINT CHAMOND (TEN SQUASH CLUB)",
+   "ville": "ST CHAMOND",
+   "distance_km": 39.6,
+   "prix": "20 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/331336"
     }
    ]
   }
