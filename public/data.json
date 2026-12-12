@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-11",
-  "fin": "2027-04-11",
-  "genere": "2026-12-11T21:50",
+  "debut": "2026-12-12",
+  "fin": "2027-04-12",
+  "genere": "2026-12-12T20:31",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 384
+    "nb": 375
    },
    {
     "nom": "Playtomic",
@@ -23,159 +23,12 @@
     "nom": "4PADEL",
     "ok": false,
     "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-11T00%3A00%3A00.000Z&startingDateTo=2027-04-11T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-12T00%3A00%3A00.000Z&startingDateTo=2027-04-12T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
    }
   ],
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-11",
-   "fin": "2026-12-11",
-   "heure": "13:00",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 13h - 19h Bois d'Ars",
-   "club": "TENNIS & PADEL CLUB DU BOIS D'ARS",
-   "ville": "Limonest",
-   "distance_km": 10.6,
-   "prix": "20 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/322707"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-11",
-   "fin": "2026-12-11",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P100M/P50H Du Vendredi CRAPONNE",
-   "club": "PADEL SHOT LYON",
-   "ville": "CRAPONNE",
-   "distance_km": 7.1,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/267230"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-11",
-   "fin": "2026-12-11",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 DU VENDREDI",
-   "club": "STELLA PADEL SOCIETY",
-   "ville": "Dardilly",
-   "distance_km": 8.1,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/321945"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-11",
-   "fin": "2026-12-11",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 PS ST Genis Laval",
-   "club": "PADEL SHOT LYON",
-   "ville": "SAINT GENIS LAVAL",
-   "distance_km": 8.3,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/269515"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-11",
-   "fin": "2026-12-11",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25H - Esprit Padel La Boisse",
-   "club": "ESPRIT PADEL LA BOISSE",
-   "ville": "LA BOISSE",
-   "distance_km": 19.2,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/271249"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-11",
-   "fin": "2026-12-11",
-   "heure": "",
-   "niveaux": [
-    "P250"
-   ],
-   "libelle": "ALL IN P250 Villefranche",
-   "club": "ALL IN PADEL 69",
-   "ville": "VILLEFRANCHE SUR SAONE",
-   "distance_km": 27.3,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/270025"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-11",
-   "fin": "2026-12-11",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 du Vendredi soir - POLE PADEL BELLEVILLE",
-   "club": "POLE PADEL",
-   "ville": "BELLEVILLE",
-   "distance_km": 38.4,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/328877"
-    }
-   ]
-  },
   {
    "debut": "2026-12-12",
    "fin": "2026-12-12",
