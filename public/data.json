@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-14",
-  "fin": "2027-04-14",
-  "genere": "2026-12-14T22:12",
+  "debut": "2026-12-16",
+  "fin": "2027-04-16",
+  "genere": "2026-12-16T00:58",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 363
+    "nb": 361
    },
    {
     "nom": "Playtomic",
@@ -23,264 +23,12 @@
     "nom": "4PADEL",
     "ok": false,
     "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-14T00%3A00%3A00.000Z&startingDateTo=2027-04-14T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-16T00%3A00%3A00.000Z&startingDateTo=2027-04-16T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
    }
   ],
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-14",
-   "fin": "2026-12-14",
-   "heure": "07:00",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 Mâchon ! de 7h à 12h",
-   "club": "ESPRIT PADEL CLUB",
-   "ville": "ST PRIEST",
-   "distance_km": 12.3,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/271653"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-14",
-   "fin": "2026-12-14",
-   "heure": "10:00",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 Hommes Matin UrbanPadel Dardilly (10h-16h)",
-   "club": "URBAN PADEL DARDILLY",
-   "ville": "Dardilly",
-   "distance_km": 8.2,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/272231"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-14",
-   "fin": "2026-12-14",
-   "heure": "",
-   "niveaux": [
-    "P250"
-   ],
-   "libelle": "P250H Du Lundi CRAPONNE",
-   "club": "PADEL SHOT LYON",
-   "ville": "CRAPONNE",
-   "distance_km": 7.1,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/267229"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-14",
-   "fin": "2026-12-14",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 Flash",
-   "club": "STELLA PADEL SOCIETY",
-   "ville": "Dardilly",
-   "distance_km": 8.1,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/326670"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-14",
-   "fin": "2026-12-14",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 PS ST GENIS LAVAL",
-   "club": "PADEL SHOT LYON",
-   "ville": "SAINT GENIS LAVAL",
-   "distance_km": 8.3,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/265882"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-14",
-   "fin": "2026-12-14",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 H Journée Olympia",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/264769"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-14",
-   "fin": "2026-12-14",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "ALL IN P50 Villefranche",
-   "club": "ALL IN PADEL 69",
-   "ville": "VILLEFRANCHE SUR SAONE",
-   "distance_km": 27.3,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/270026"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-15",
-   "fin": "2026-12-15",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 MESSIEURS AS CALUIRE mardi 15/12 (matin)",
-   "club": "CALUIRE (TENNIS CLUB AS)",
-   "ville": "CALUIRE ET CUIRE",
-   "distance_km": 4.9,
-   "prix": "20 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/270644"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-15",
-   "fin": "2026-12-15",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "ALL IN COUNTRY CLUB P100H",
-   "club": "ALL IN COUNTRY CLUB DECINES",
-   "ville": "DECINES CHARPIEU",
-   "distance_km": 11.0,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/267714"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-15",
-   "fin": "2026-12-15",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "ALL IN P25",
-   "club": "ALL IN PADEL 69",
-   "ville": "DECINES CHARPIEU",
-   "distance_km": 11.2,
-   "prix": "20 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/303958"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-15",
-   "fin": "2026-12-15",
-   "heure": "",
-   "niveaux": [
-    "P500"
-   ],
-   "libelle": "P500 JOURNEE",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/263822"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-15",
-   "fin": "2026-12-15",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 Soirée",
-   "club": "VIENNE TC",
-   "ville": "VIENNE",
-   "distance_km": 28.8,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/272192"
-    }
-   ]
-  },
   {
    "debut": "2026-12-16",
    "fin": "2026-12-16",
@@ -1664,6 +1412,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/272195"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-08",
+   "fin": "2027-01-09",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 lyon padel vv et P50 mixtes Lyon padel",
+   "club": "LYON PADEL",
+   "ville": "VAULX EN VELIN",
+   "distance_km": 5.9,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/343992"
     }
    ]
   },
@@ -3205,6 +2974,27 @@
    "fin": "2027-01-25",
    "heure": "",
    "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 FLASH",
+   "club": "STELLA PADEL SOCIETY",
+   "ville": "Dardilly",
+   "distance_km": 8.1,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/326690"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-25",
+   "fin": "2027-01-25",
+   "heure": "",
+   "niveaux": [
     "P500"
    ],
    "libelle": "P500H - Esprit Padel La Boisse",
@@ -3690,6 +3480,48 @@
    "niveaux": [
     "P50"
    ],
+   "libelle": "P50 MESSIEURS AS CALUIRE mardi 02/02 (matin)",
+   "club": "CALUIRE (TENNIS CLUB AS)",
+   "ville": "CALUIRE ET CUIRE",
+   "distance_km": 4.9,
+   "prix": "20 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/270655"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-02",
+   "fin": "2027-02-02",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "ALL IN P50",
+   "club": "ALL IN PADEL 69",
+   "ville": "DECINES CHARPIEU",
+   "distance_km": 11.2,
+   "prix": "20 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/303961"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-02",
+   "fin": "2027-02-02",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
    "libelle": "P50 H SOIREE",
    "club": "OLYMPIA SPORTS",
    "ville": "PONT EVEQUE",
@@ -3722,6 +3554,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/326051"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-03",
+   "fin": "2027-02-03",
+   "heure": "09:00",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 Hommes Flash (9h-13h)",
+   "club": "GONES PADEL",
+   "ville": "Irigny",
+   "distance_km": 8.0,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/268874"
     }
    ]
   },
@@ -3827,6 +3680,69 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/337773"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-05",
+   "fin": "2027-02-05",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P50M/P25H Du Vendredi CRAPONNE",
+   "club": "PADEL SHOT LYON",
+   "ville": "CRAPONNE",
+   "distance_km": 7.1,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/267247"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-05",
+   "fin": "2027-02-05",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50H & P50D",
+   "club": "STELLA PADEL SOCIETY",
+   "ville": "Dardilly",
+   "distance_km": 8.1,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/326821"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-05",
+   "fin": "2027-02-05",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 PS SAINT GENIS LAVAL",
+   "club": "PADEL SHOT LYON",
+   "ville": "SAINT GENIS LAVAL",
+   "distance_km": 8.3,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/269533"
     }
    ]
   },
@@ -4967,6 +4883,27 @@
   {
    "debut": "2027-03-05",
    "fin": "2027-03-05",
+   "heure": "17:00",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 Hommes (17h-23h)",
+   "club": "GONES PADEL",
+   "ville": "Irigny",
+   "distance_km": 8.0,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/328303"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-05",
+   "fin": "2027-03-05",
    "heure": "",
    "niveaux": [
     "P25"
@@ -5843,6 +5780,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/330984"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-15",
+   "fin": "2027-04-15",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "EP LA BOISSE - P50 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336723"
     }
    ]
   }
