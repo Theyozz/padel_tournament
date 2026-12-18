@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-17",
-  "fin": "2027-04-17",
-  "genere": "2026-12-17T11:32",
+  "debut": "2026-12-18",
+  "fin": "2027-04-18",
+  "genere": "2026-12-18T11:03",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 365
+    "nb": 377
    },
    {
     "nom": "Playtomic",
@@ -23,117 +23,12 @@
     "nom": "4PADEL",
     "ok": false,
     "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-17T00%3A00%3A00.000Z&startingDateTo=2027-04-17T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-18T00%3A00%3A00.000Z&startingDateTo=2027-04-18T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
    }
   ],
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-17",
-   "fin": "2026-12-17",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 - Lyon V&V Padel",
-   "club": "LYON PADEL",
-   "ville": "VAULX EN VELIN",
-   "distance_km": 5.9,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/300407"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-17",
-   "fin": "2026-12-17",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 du 17/12 Padel Côtière",
-   "club": "PADEL COTIERE",
-   "ville": "Neyron",
-   "distance_km": 9.6,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/311767"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-17",
-   "fin": "2026-12-18",
-   "heure": "",
-   "niveaux": [
-    "P250"
-   ],
-   "libelle": "ALL IN P250H & P100X",
-   "club": "ALL IN PADEL 69",
-   "ville": "DECINES CHARPIEU",
-   "distance_km": 11.2,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/270372"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-17",
-   "fin": "2026-12-17",
-   "heure": "",
-   "niveaux": [
-    "P250"
-   ],
-   "libelle": "P250 JOURNEE",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/263823"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-17",
-   "fin": "2026-12-17",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 Hommes",
-   "club": "EDEN PADEL La Grand-Croix",
-   "ville": "LA GRAND CROIX",
-   "distance_km": 35.5,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/322179"
-    }
-   ]
-  },
   {
    "debut": "2026-12-18",
    "fin": "2026-12-18",
@@ -278,6 +173,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/322167"
+    }
+   ]
+  },
+  {
+   "debut": "2026-12-19",
+   "fin": "2026-12-19",
+   "heure": "09:00",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "P250 Hommes Matin UrbanPadel Dardilly (09h-17h)",
+   "club": "URBAN PADEL DARDILLY",
+   "ville": "Dardilly",
+   "distance_km": 8.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/272232"
     }
    ]
   },
@@ -1118,6 +1034,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/271121"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-04",
+   "fin": "2027-01-04",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 du Samedi après-midi - POLE PADEL BELLEVILLE",
+   "club": "POLE PADEL",
+   "ville": "BELLEVILLE",
+   "distance_km": 38.4,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/340892"
     }
    ]
   },
@@ -1968,6 +1905,27 @@
    "niveaux": [
     "P100"
    ],
+   "libelle": "p100 lyon padel vv",
+   "club": "LYON PADEL",
+   "ville": "VAULX EN VELIN",
+   "distance_km": 5.9,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/338054"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-14",
+   "fin": "2027-01-14",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
    "libelle": "P100 Hommes Soir",
    "club": "EDEN PADEL La Grand-Croix",
    "ville": "LA GRAND CROIX",
@@ -2231,6 +2189,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/340013"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-16",
+   "fin": "2027-01-16",
+   "heure": "",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "P250 du Samedi après-midi - POLE PADEL BELLEVILLE",
+   "club": "POLE PADEL",
+   "ville": "BELLEVILLE",
+   "distance_km": 38.4,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/340907"
     }
    ]
   },
@@ -2575,6 +2554,27 @@
    "fin": "2027-01-21",
    "heure": "",
    "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 Hommes 2B SPORTS",
+   "club": "2B SPORTS",
+   "ville": "VILLEURBANNE",
+   "distance_km": 5.4,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/338030"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-21",
+   "fin": "2027-01-21",
+   "heure": "",
+   "niveaux": [
     "P250"
    ],
    "libelle": "ALL IN P250",
@@ -2886,6 +2886,48 @@
    ]
   },
   {
+   "debut": "2027-01-24",
+   "fin": "2027-01-24",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 du dimanche après-midi- POLE PADEL BELLEVILLE",
+   "club": "POLE PADEL",
+   "ville": "BELLEVILLE",
+   "distance_km": 38.4,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/340922"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-25",
+   "fin": "2027-01-25",
+   "heure": "10:00",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "P250 Hommes Matin UrbanPadel Dardilly (10h-16h)",
+   "club": "URBAN PADEL DARDILLY",
+   "ville": "Dardilly",
+   "distance_km": 8.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/272237"
+    }
+   ]
+  },
+  {
    "debut": "2027-01-25",
    "fin": "2027-01-25",
    "heure": "",
@@ -2924,6 +2966,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/326690"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-25",
+   "fin": "2027-01-25",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 PS ST GENIS LAVAL",
+   "club": "PADEL SHOT LYON",
+   "ville": "SAINT GENIS LAVAL",
+   "distance_km": 8.3,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/265890"
     }
    ]
   },
@@ -3029,6 +3092,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/327889"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-26",
+   "fin": "2027-01-26",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 MESSIEURS AS CALUIRE mardi 26/01 (matin)",
+   "club": "CALUIRE (TENNIS CLUB AS)",
+   "ville": "CALUIRE ET CUIRE",
+   "distance_km": 4.9,
+   "prix": "20 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/270654"
     }
    ]
   },
@@ -3428,6 +3512,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/270655"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-02",
+   "fin": "2027-02-02",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 du 02/02 Padel Côtière",
+   "club": "PADEL COTIERE",
+   "ville": "Neyron",
+   "distance_km": 9.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/348714"
     }
    ]
   },
@@ -3984,6 +4089,27 @@
    "niveaux": [
     "P25"
    ],
+   "libelle": "P25 du 09/02 Padel Côtière",
+   "club": "PADEL COTIERE",
+   "ville": "Neyron",
+   "distance_km": 9.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/348717"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-09",
+   "fin": "2027-02-09",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
    "libelle": "P25 H SOIREE",
    "club": "OLYMPIA SPORTS",
    "ville": "PONT EVEQUE",
@@ -4016,6 +4142,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/270391"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-12",
+   "fin": "2027-02-14",
+   "heure": "",
+   "niveaux": [
+    "P1000"
+   ],
+   "libelle": "P1000 PadelShot Lyon",
+   "club": "PADEL SHOT LYON",
+   "ville": "CRAPONNE",
+   "distance_km": 7.1,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/283299"
     }
    ]
   },
@@ -5843,6 +5990,48 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/330992"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-17",
+   "fin": "2027-04-17",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 MESSIEURS ST MAURICE DE BEYNOST TENNIS & PADEL",
+   "club": "SAINT MAURICE (TENNIS)",
+   "ville": "ST MAURICE DE BEYNOST",
+   "distance_km": 13.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/332355"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-17",
+   "fin": "2027-04-17",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25",
+   "club": "SAINT CHAMOND (TEN SQUASH CLUB)",
+   "ville": "ST CHAMOND",
+   "distance_km": 39.6,
+   "prix": "20 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/331303"
     }
    ]
   }
