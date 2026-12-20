@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-19",
-  "fin": "2027-04-19",
-  "genere": "2026-12-19T10:32",
+  "debut": "2026-12-20",
+  "fin": "2027-04-20",
+  "genere": "2026-12-20T10:41",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 375
+    "nb": 368
    },
    {
     "nom": "Playtomic",
@@ -23,180 +23,12 @@
     "nom": "4PADEL",
     "ok": false,
     "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-19T00%3A00%3A00.000Z&startingDateTo=2027-04-19T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-20T00%3A00%3A00.000Z&startingDateTo=2027-04-20T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
    }
   ],
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-19",
-   "heure": "09:00",
-   "niveaux": [
-    "P250"
-   ],
-   "libelle": "P250 Hommes Matin UrbanPadel Dardilly (09h-17h)",
-   "club": "URBAN PADEL DARDILLY",
-   "ville": "Dardilly",
-   "distance_km": 8.2,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/272232"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-19",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 lyon padel vv",
-   "club": "LYON PADEL",
-   "ville": "VAULX EN VELIN",
-   "distance_km": 5.9,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/323135"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-19",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 Padel Cotière",
-   "club": "NEYRON (TENNIS CLUB DE)",
-   "ville": "NEYRON",
-   "distance_km": 9.5,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/271901"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-20",
-   "heure": "",
-   "niveaux": [
-    "P500"
-   ],
-   "libelle": "P500 DAMES / P500 MESSIEURS",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/263824"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-19",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "ALL IN P100 Villefranche",
-   "club": "ALL IN PADEL 69",
-   "ville": "VILLEFRANCHE SUR SAONE",
-   "distance_km": 27.3,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/270028"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-19",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 Journée",
-   "club": "VIENNE TC",
-   "ville": "VIENNE",
-   "distance_km": 28.8,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/272193"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-19",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 DAMES JOURNEE",
-   "club": "MAISON PADEL",
-   "ville": "ST JEAN DE BOURNAY",
-   "distance_km": 36.7,
-   "prix": "",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/271113"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-19",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 HOMMES JOURNEE",
-   "club": "MAISON PADEL",
-   "ville": "ST JEAN DE BOURNAY",
-   "distance_km": 36.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/271115"
-    }
-   ]
-  },
   {
    "debut": "2026-12-20",
    "fin": "2026-12-20",
@@ -6011,6 +5843,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/331303"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-19",
+   "fin": "2027-04-19",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "EP LA BOISSE - P100 messieurs journée",
+   "club": "ESPRIT PADEL LA BOISSE",
+   "ville": "LA BOISSE",
+   "distance_km": 19.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/336787"
     }
    ]
   }
