@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-21",
-  "fin": "2027-04-21",
-  "genere": "2026-12-21T12:47",
+  "debut": "2026-12-22",
+  "fin": "2027-04-22",
+  "genere": "2026-12-22T12:30",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 363
+    "nb": 368
    },
    {
     "nom": "Playtomic",
@@ -23,117 +23,12 @@
     "nom": "4PADEL",
     "ok": false,
     "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-21T00%3A00%3A00.000Z&startingDateTo=2027-04-21T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-22T00%3A00%3A00.000Z&startingDateTo=2027-04-22T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
    }
   ],
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-21",
-   "fin": "2026-12-21",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 Hommes | Journée",
-   "club": "URBAN PADEL DARDILLY",
-   "ville": "Dardilly",
-   "distance_km": 8.2,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/321810"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-21",
-   "fin": "2026-12-21",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100H - Esprit Padel La Boisse",
-   "club": "ESPRIT PADEL LA BOISSE",
-   "ville": "LA BOISSE",
-   "distance_km": 19.2,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/271260"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-21",
-   "fin": "2026-12-21",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 H journée Olympia",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/264772"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-21",
-   "fin": "2026-12-21",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 H JOURNEE",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/268174"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-21",
-   "fin": "2026-12-21",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 HOMMES JOURNEE",
-   "club": "MAISON PADEL",
-   "ville": "ST JEAN DE BOURNAY",
-   "distance_km": 36.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/271116"
-    }
-   ]
-  },
   {
    "debut": "2026-12-22",
    "fin": "2026-12-22",
@@ -194,6 +89,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/319514"
+    }
+   ]
+  },
+  {
+   "debut": "2026-12-23",
+   "fin": "2026-12-23",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 Hommes Journée",
+   "club": "MAISON PADEL",
+   "ville": "ST JEAN DE BOURNAY",
+   "distance_km": 36.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/351614"
     }
    ]
   },
@@ -1080,6 +996,27 @@
    ]
   },
   {
+   "debut": "2027-01-08",
+   "fin": "2027-01-08",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 du Vendredi soir - POLE PADEL BELLEVILLE",
+   "club": "POLE PADEL",
+   "ville": "BELLEVILLE",
+   "distance_km": 38.4,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/350961"
+    }
+   ]
+  },
+  {
    "debut": "2027-01-09",
    "fin": "2027-01-09",
    "heure": "09:00",
@@ -1630,6 +1567,27 @@
    "fin": "2027-01-15",
    "heure": "",
    "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 Hommes | Journée",
+   "club": "URBAN PADEL DARDILLY",
+   "ville": "Dardilly",
+   "distance_km": 8.2,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/324732"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-15",
+   "fin": "2027-01-15",
+   "heure": "",
+   "niveaux": [
     "P25"
    ],
    "libelle": "P25 PS ST Genis Laval",
@@ -1727,6 +1685,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/271128"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-15",
+   "fin": "2027-01-15",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 du Vendredi soir - POLE PADEL BELLEVILLE",
+   "club": "POLE PADEL",
+   "ville": "BELLEVILLE",
+   "distance_km": 38.4,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/350962"
     }
    ]
   },
@@ -2403,6 +2382,27 @@
    ]
   },
   {
+   "debut": "2027-01-22",
+   "fin": "2027-01-22",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 du Vendredi soir - POLE PADEL BELLEVILLE",
+   "club": "POLE PADEL",
+   "ville": "BELLEVILLE",
+   "distance_km": 38.4,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/350963"
+    }
+   ]
+  },
+  {
    "debut": "2027-01-23",
    "fin": "2027-01-23",
    "heure": "",
@@ -2949,6 +2949,27 @@
    ]
   },
   {
+   "debut": "2027-01-29",
+   "fin": "2027-01-29",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 du Vendredi soir - POLE PADEL BELLEVILLE",
+   "club": "POLE PADEL",
+   "ville": "BELLEVILLE",
+   "distance_km": 38.4,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/350966"
+    }
+   ]
+  },
+  {
    "debut": "2027-01-30",
    "fin": "2027-01-30",
    "heure": "09:00",
@@ -3071,6 +3092,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/269750"
+    }
+   ]
+  },
+  {
+   "debut": "2027-01-30",
+   "fin": "2027-01-30",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 du Samedi après-midi - POLE PADEL BELLEVILLE",
+   "club": "POLE PADEL",
+   "ville": "BELLEVILLE",
+   "distance_km": 38.4,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/350969"
     }
    ]
   },
@@ -4902,6 +4944,27 @@
    ]
   },
   {
+   "debut": "2027-03-07",
+   "fin": "2027-03-07",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 homme",
+   "club": "VIENNE TC",
+   "ville": "VIENNE",
+   "distance_km": 28.8,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/337203"
+    }
+   ]
+  },
+  {
    "debut": "2027-03-08",
    "fin": "2027-03-08",
    "heure": "",
@@ -4940,6 +5003,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336613"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-08",
+   "fin": "2027-03-08",
+   "heure": "",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "P250 HOMMES JOURNEE",
+   "club": "MAISON PADEL",
+   "ville": "ST JEAN DE BOURNAY",
+   "distance_km": 36.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/322920"
     }
    ]
   },
@@ -5822,6 +5906,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336787"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-21",
+   "fin": "2027-04-21",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 Hommes journée",
+   "club": "EDEN PADEL La Grand-Croix",
+   "ville": "LA GRAND CROIX",
+   "distance_km": 35.5,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/331001"
     }
    ]
   }
