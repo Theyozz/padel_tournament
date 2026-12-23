@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-22",
-  "fin": "2027-04-22",
-  "genere": "2026-12-22T12:30",
+  "debut": "2026-12-23",
+  "fin": "2027-04-23",
+  "genere": "2026-12-23T12:04",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 368
+    "nb": 378
    },
    {
     "nom": "Playtomic",
@@ -23,54 +23,12 @@
     "nom": "4PADEL",
     "ok": false,
     "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-22T00%3A00%3A00.000Z&startingDateTo=2027-04-22T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-23T00%3A00%3A00.000Z&startingDateTo=2027-04-23T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
    }
   ],
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-22",
-   "fin": "2026-12-22",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "p50 lyon padel vv",
-   "club": "LYON PADEL",
-   "ville": "VAULX EN VELIN",
-   "distance_km": 5.9,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/323137"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-22",
-   "fin": "2026-12-22",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 H SOIREE",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/268176"
-    }
-   ]
-  },
   {
    "debut": "2026-12-23",
    "fin": "2026-12-23",
@@ -257,6 +215,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/303959"
+    }
+   ]
+  },
+  {
+   "debut": "2026-12-30",
+   "fin": "2026-12-30",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 Rapido ! Vite fait , bien fait !",
+   "club": "ESPRIT PADEL CLUB",
+   "ville": "ST PRIEST",
+   "distance_km": 12.3,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/351676"
     }
    ]
   },
@@ -3249,6 +3228,27 @@
    "niveaux": [
     "P50"
    ],
+   "libelle": "ALL IN COUNTRY CLUB P50H",
+   "club": "ALL IN COUNTRY CLUB DECINES",
+   "ville": "DECINES CHARPIEU",
+   "distance_km": 11.0,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/267702"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-02",
+   "fin": "2027-02-02",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
    "libelle": "ALL IN P50",
    "club": "ALL IN PADEL 69",
    "ville": "DECINES CHARPIEU",
@@ -3533,6 +3533,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/269564"
+    }
+   ]
+  },
+  {
+   "debut": "2027-02-06",
+   "fin": "2027-02-06",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 Messieurs + P50 Dames",
+   "club": "ESPRIT PADEL CLUB",
+   "ville": "ST PRIEST",
+   "distance_km": 12.3,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/271717"
     }
    ]
   },
@@ -5070,6 +5091,27 @@
    ]
   },
   {
+   "debut": "2027-03-11",
+   "fin": "2027-03-11",
+   "heure": "",
+   "niveaux": [
+    "P25"
+   ],
+   "libelle": "P25 H SOIREE",
+   "club": "OLYMPIA SPORTS",
+   "ville": "PONT EVEQUE",
+   "distance_km": 26.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/330182"
+    }
+   ]
+  },
+  {
    "debut": "2027-03-12",
    "fin": "2027-03-12",
    "heure": "",
@@ -5116,6 +5158,27 @@
    "fin": "2027-03-12",
    "heure": "",
    "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 SOIREE",
+   "club": "OLYMPIA SPORTS",
+   "ville": "PONT EVEQUE",
+   "distance_km": 26.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/328467"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-12",
+   "fin": "2027-03-12",
+   "heure": "",
+   "niveaux": [
     "P25"
    ],
    "libelle": "P25 Hommes Après midi",
@@ -5129,6 +5192,69 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/330979"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-13",
+   "fin": "2027-03-13",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 HOMMES APRES MIDI",
+   "club": "MAISON PADEL",
+   "ville": "ST JEAN DE BOURNAY",
+   "distance_km": 36.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/322538"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-14",
+   "fin": "2027-03-14",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 Journée",
+   "club": "VIENNE TC",
+   "ville": "VIENNE",
+   "distance_km": 28.8,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/339058"
+    }
+   ]
+  },
+  {
+   "debut": "2027-03-15",
+   "fin": "2027-03-15",
+   "heure": "",
+   "niveaux": [
+    "P250"
+   ],
+   "libelle": "P250 JOURNEE",
+   "club": "OLYMPIA SPORTS",
+   "ville": "PONT EVEQUE",
+   "distance_km": 26.7,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/329086"
     }
    ]
   },
