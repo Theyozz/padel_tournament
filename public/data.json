@@ -4,26 +4,25 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-24",
-  "fin": "2027-04-24",
-  "genere": "2026-12-24T12:14",
+  "debut": "2026-12-25",
+  "fin": "2027-04-25",
+  "genere": "2026-12-25T12:01",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 377
+    "nb": 379
    },
    {
     "nom": "Playtomic",
-    "ok": false,
-    "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://playtomic.com/search?q=Lyon"
+    "ok": true,
+    "nb": 0
    },
    {
     "nom": "4PADEL",
     "ok": false,
     "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-24T00%3A00%3A00.000Z&startingDateTo=2027-04-24T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-25T00%3A00%3A00.000Z&startingDateTo=2027-04-25T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
    }
   ],
   "doublons": 0
@@ -6032,6 +6031,27 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/336790"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-24",
+   "fin": "2027-04-24",
+   "heure": "",
+   "niveaux": [
+    "P50"
+   ],
+   "libelle": "P50 MESSIEURS SAINT CHAMOND",
+   "club": "SAINT CHAMOND (TEN SQUASH CLUB)",
+   "ville": "ST CHAMOND",
+   "distance_km": 39.6,
+   "prix": "20 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/331308"
     }
    ]
   }
