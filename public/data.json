@@ -4,25 +4,26 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-25",
-  "fin": "2027-04-25",
-  "genere": "2026-12-25T12:01",
+  "debut": "2026-12-26",
+  "fin": "2027-04-26",
+  "genere": "2026-12-26T11:31",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 379
+    "nb": 383
    },
    {
     "nom": "Playtomic",
-    "ok": true,
-    "nb": 0
+    "ok": false,
+    "nb": 0,
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://playtomic.com/search?q=Lyon"
    },
    {
     "nom": "4PADEL",
     "ok": false,
     "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-25T00%3A00%3A00.000Z&startingDateTo=2027-04-25T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-26T00%3A00%3A00.000Z&startingDateTo=2027-04-26T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
    }
   ],
   "doublons": 0
@@ -6052,6 +6053,48 @@
     {
      "nom": "Ten'Up",
      "lien": "https://tenup.fft.fr/tournoi/331308"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-25",
+   "fin": "2027-04-25",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 Padel Côtière",
+   "club": "PADEL COTIERE",
+   "ville": "Neyron",
+   "distance_km": 9.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/328350"
+    }
+   ]
+  },
+  {
+   "debut": "2027-04-25",
+   "fin": "2027-04-25",
+   "heure": "",
+   "niveaux": [
+    "P100"
+   ],
+   "libelle": "P100 HOMMES ST MAURICE DE BEYNOST TENNIS & PADEL",
+   "club": "SAINT MAURICE (TENNIS)",
+   "ville": "ST MAURICE DE BEYNOST",
+   "distance_km": 13.6,
+   "prix": "25 €",
+   "inscrits": "",
+   "niveau_playtomic": "",
+   "sources": [
+    {
+     "nom": "Ten'Up",
+     "lien": "https://tenup.fft.fr/tournoi/330663"
     }
    ]
   }
