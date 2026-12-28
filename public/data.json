@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-27",
-  "fin": "2027-04-27",
-  "genere": "2026-12-27T11:40",
+  "debut": "2026-12-28",
+  "fin": "2027-04-28",
+  "genere": "2026-12-28T14:00",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 382
+    "nb": 379
    },
    {
     "nom": "Playtomic",
@@ -23,33 +23,12 @@
     "nom": "4PADEL",
     "ok": false,
     "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-27T00%3A00%3A00.000Z&startingDateTo=2027-04-27T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-28T00%3A00%3A00.000Z&startingDateTo=2027-04-28T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
    }
   ],
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-27",
-   "fin": "2026-12-27",
-   "heure": "",
-   "niveaux": [
-    "P100"
-   ],
-   "libelle": "P100 H",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/268180"
-    }
-   ]
-  },
   {
    "debut": "2026-12-28",
    "fin": "2026-12-28",
@@ -3039,7 +3018,7 @@
    "niveaux": [
     "P250"
    ],
-   "libelle": "P250 du Samedi après-midi - POLE PADEL BELLEVILLE",
+   "libelle": "P250 du dimanche après-midi- POLE PADEL BELLEVILLE",
    "club": "POLE PADEL",
    "ville": "BELLEVILLE",
    "distance_km": 38.4,
