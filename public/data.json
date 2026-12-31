@@ -4,14 +4,14 @@
   "epreuve": "DM",
   "niveaux": [],
   "hors_fft": true,
-  "debut": "2026-12-30",
+  "debut": "2026-12-31",
   "fin": "2027-04-30",
-  "genere": "2026-12-30T12:39",
+  "genere": "2026-12-31T12:57",
   "sources": [
    {
     "nom": "Ten'Up",
     "ok": true,
-    "nb": 376
+    "nb": 371
    },
    {
     "nom": "Playtomic",
@@ -23,96 +23,12 @@
     "nom": "4PADEL",
     "ok": false,
     "nb": 0,
-    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-30T00%3A00%3A00.000Z&startingDateTo=2027-04-30T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
+    "erreur": "HTTPError: 403 Client Error: Forbidden for url: https://api2-front.lefive.fr/competitions?appId=2&isChannelWeb=true&startingDateFrom=2026-12-31T00%3A00%3A00.000Z&startingDateTo=2027-04-30T00%3A00%3A00.000Z&endingDateFrom=&endingDateTo=&sex=All&fieldTypeId=&competitionLevels=&center=&active=true&type"
    }
   ],
   "doublons": 0
  },
  "tournois": [
-  {
-   "debut": "2026-12-30",
-   "fin": "2026-12-30",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "ALL IN P50",
-   "club": "ALL IN PADEL 69",
-   "ville": "DECINES CHARPIEU",
-   "distance_km": 11.2,
-   "prix": "20 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/303959"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-30",
-   "fin": "2026-12-30",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 Rapido ! Vite fait , bien fait !",
-   "club": "ESPRIT PADEL CLUB",
-   "ville": "ST PRIEST",
-   "distance_km": 12.3,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/351676"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-30",
-   "fin": "2026-12-30",
-   "heure": "",
-   "niveaux": [
-    "P50"
-   ],
-   "libelle": "P50 H SOIREE",
-   "club": "OLYMPIA SPORTS",
-   "ville": "PONT EVEQUE",
-   "distance_km": 26.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/268191"
-    }
-   ]
-  },
-  {
-   "debut": "2026-12-30",
-   "fin": "2026-12-30",
-   "heure": "",
-   "niveaux": [
-    "P25"
-   ],
-   "libelle": "P25 HOMMES APRES MIDI",
-   "club": "MAISON PADEL",
-   "ville": "ST JEAN DE BOURNAY",
-   "distance_km": 36.7,
-   "prix": "25 €",
-   "inscrits": "",
-   "niveau_playtomic": "",
-   "sources": [
-    {
-     "nom": "Ten'Up",
-     "lien": "https://tenup.fft.fr/tournoi/318624"
-    }
-   ]
-  },
   {
    "debut": "2026-12-31",
    "fin": "2026-12-31",
